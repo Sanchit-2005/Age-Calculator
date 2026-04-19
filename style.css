@@ -7,7 +7,7 @@
 .box{
     
     width: 90%;
-    max-width: 350px;
+    max-width: 650px;
    margin: 50px  100px;
   
 
@@ -73,4 +73,12 @@ button{
     outline: none;
     border-radius: 5px;
     font-weight: 200;
+}
+
+h2{
+    
+    margin-top: 50px;
+    color: #C71E64;
+    font-weight: 900;
+    font-size: 30px;
 }
